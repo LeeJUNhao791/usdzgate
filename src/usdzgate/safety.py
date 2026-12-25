@@ -18,10 +18,10 @@ DEFAULT_MAX_TOTAL_DECOMPRESSED_BYTES = 256 * 1024 * 1024  # 256 MiB archive cap
 _WIN_REPARSE_ATTR = getattr(stat, "FILE_ATTRIBUTE_REPARSE_POINT", 0x0400)
 
 _HOST_PATH_PATTERNS: tuple[re.Pattern[str], ...] = (
-    re.compile(r"(?i)[A-Za-z]:\\Users\\[^\\\s\"',;<>|]+"),
-    re.compile(r"(?i)[A-Za-z]:/Users/[^/\s\"',;<>|]+"),
-    re.compile(r"/Users/[^/\s\"',;<>|]+"),
-    re.compile(r"/home/[^/\s\"',;<>|]+"),
+    re.compile(r"(?i)[A-Za-z]:\\Users\\[^\\/\s\"',;<>|]+"),
+    re.compile(r"(?i)[A-Za-z]:/Users/[^\\/\s\"',;<>|]+"),
+    re.compile(r"/Users/[^\\/\s\"',;<>|]+"),
+    re.compile(r"/home/[^\\/\s\"',;<>|]+"),
 )
 
 _SECRET_PREFIX_RE = re.compile(
