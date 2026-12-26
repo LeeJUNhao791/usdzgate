@@ -1,6 +1,6 @@
 === usdzgate offline Apple USDZ & GLB<->USDZ parity gate demo ===
 
-[1/4] check examples/broken-sofa.usdz --out <new-dir> (16.61 ms)
+[1/4] check examples/broken-sofa.usdz --out <new-dir> (8.45 ms)
       Result          : FAIL (exit 1) | stored=False | aligned64=False | VRAM=340.48 MiB
       Rule counts     : {"UZ101": 2, "UZ102": 1, "UZ201": 2, "UZ301": 2}
       - UZ101 [HIGH] (usdz-container-compression) — 2 archive member(s) use ZIP compression instead of uncompressed ZIP_STORED required by Apple USDZ mmap loading.
@@ -12,17 +12,17 @@
       - UZ301 [HIGH] (usdz-texture-vram-budget) — Estimated texture GPU VRAM (340.48 MiB incl. 1.33x mipmaps) exceeds budget (128.0 MiB).
       Reports written : report.json, report.md, report.html (create-only, zero-script CSP HTML)
 
-[2/4] parity examples/sofa.glb examples/broken-sofa.usdz (13.14 ms)
+[2/4] parity examples/sofa.glb examples/broken-sofa.usdz (9.57 ms)
       Result          : FAIL (exit 1) | glb_extents=[2.2, 0.85, 0.95] m | usdz_physical=[0.022, 0.0095, 0.0085] m | scale_ratio=100.0x
       Rule counts     : {"UZ101": 2, "UZ102": 1, "UZ201": 2, "UZ301": 2, "UZ401": 2, "UZ402": 1}
       - UZ401 [HIGH] (parity-up-axis-drift) — GLB↔USDZ orientation mismatch: glTF 2.0 is strictly Y-up while USDZ declares `upAxis = "Z"`.
       - UZ401 [HIGH] (parity-scale-drift) — GLB↔USDZ physical scale drift of 100.00x (USDZ is smaller than GLB; tolerance <= 1.05x).
       - UZ402 [MEDIUM] (parity-texture-coverage-drift) — GLB↔USDZ texture count mismatch: GLB uses 2 texture(s), while USDZ embeds only 1; missing PBR slots: normal.
 
-[3/4] check examples/ship-ready-sofa.usdz (21.66 ms)
+[3/4] check examples/ship-ready-sofa.usdz (2.62 ms)
       Result          : PASS (exit 0) | stored=True | aligned64=True | textures=2 | VRAM=42.56 MiB | findings=0
 
-[4/4] parity examples/sofa.glb examples/ship-ready-sofa.usdz (3.00 ms)
+[4/4] parity examples/sofa.glb examples/ship-ready-sofa.usdz (3.49 ms)
       Result          : PASS (exit 0) | scale_ratio=1.0x | axis_swap=False | slots=['baseColor', 'normal'] | findings=0
 
-Total offline pipeline time: 54.41 ms (synthetic offline fixtures, zero network calls, zero third-party runtime deps)
+Total offline pipeline time: 24.13 ms (synthetic offline fixtures, zero network calls, zero third-party runtime deps)

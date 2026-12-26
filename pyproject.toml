@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "usdzgate"
-version = "0.1.0rc1"
+version = "0.1.0rc2"
 description = "Offline static Apple USDZ (64-byte ZIP mmap alignment, ZIP_STORED, metersPerUnit, upAxis, iOS AR Quick Look VRAM) and GLB<->USDZ 3D delivery parity gate CLI."
 readme = "README.md"
 requires-python = ">=3.11"

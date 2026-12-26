@@ -8,7 +8,7 @@
 
 **Stop shipping broken, misaligned, 100x-shrunk USDZ files to iOS AR Quick Look: statically gate Apple `.usdz` 64-byte ZIP mmap alignment, `ZIP_STORED`, `upAxis`/`metersPerUnit`, iOS texture VRAM budgets, and GLB↔USDZ cross-platform parity in one offline command.**
 
-> Preview release (`v0.1.0-preview.1`): install in a fresh virtual environment.
+> Preview release (`v0.1.0-preview.2`): install in a fresh virtual environment.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 
@@ -83,7 +83,7 @@ usdzgate parity examples/sofa.glb examples/ship-ready-sofa.usdz --format json
 | --- | --- | :--- |
 | `usdzgate check <model.usdz>` | Offline static Apple USDZ container, spatial, and VRAM gate | `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
 | `usdzgate parity <model.glb> <model.usdz>` | Full USDZ gate plus GLB↔USDZ scale, axis, and PBR texture parity | `--max-scale-ratio 1.05`, `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
-| `usdzgate --version` | Print installed version (`usdzgate 0.1.0-preview.1`) and exit `0` | — |
+| `usdzgate --version` | Print installed version (`usdzgate 0.1.0-preview.2`) and exit `0` | — |
 
 | Exit | Status | Meaning |
 | :---: | :---: | :--- |

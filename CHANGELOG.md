@@ -2,6 +2,14 @@
 
 All notable changes to `usdzgate` are documented in this file.
 
+## [0.1.0-preview.2] - 2026-12-26
+
+### Fixed & Changed
+- **Mixed-slash host path redaction hardening (`9d80c4d`)**: Expanded host home redaction patterns in `src/usdzgate/safety.py` to redact Windows drive paths with either backslashes or forward slashes (`C:\Users\*`, `D:/Users/*`) alongside `/Users/*` and `/home/*`.
+- **Windows `cp1252` demo stdout UTF-8 reconfiguration (`9d80c4d`)**: Reconfigured `sys.stdout` and `sys.stderr` to UTF-8 (`errors="replace"`) in `examples/run_demo.py` so Unicode symbols render cleanly on Windows CI runners and consoles.
+- **Cross-platform CI matrix refinement (`9d80c4d`)**: Retained full Python `3.11`–`3.13` coverage on Linux and Windows while targeting Python `3.12` on `macos-latest` to avoid runner queue bottlenecks.
+- **PEP 440 packaging & release alignment (`53c6d0d`)**: Normalized `pyproject.toml` version metadata to PEP 440 (`0.1.0rc2` corresponding to `v0.1.0-preview.2`), aligned CLI `--version` and bilingual README references, and refreshed offline demo assets.
+
 ## [0.1.0-preview.1] - 2026-12-23
 
 ### Added
