@@ -69,8 +69,8 @@ def _build_svg(
 
   <!-- Header -->
   <text x="36" y="48" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="700">usdzgate</text>
-  <rect x="172" y="27" width="164" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
-  <text x="254" y="44" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">v{__version__}</text>
+  <rect x="172" y="27" width="84" height="26" rx="13" fill="#1e293b" stroke="#334155"/>
+  <text x="214" y="44" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">v{__version__}</text>
   <text x="36" y="76" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">Offline static Apple USDZ 64-byte mmap alignment, iOS AR Quick Look VRAM, and GLB&lt;-&gt;USDZ parity gate</text>
 
   <!-- Left Panel: Broken USDZ + GLB Parity Fail -->

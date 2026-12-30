@@ -36,7 +36,8 @@ class TestCliSafetyAndReports(unittest.TestCase):
     def test_version_flag(self) -> None:
         rc, out, err = _run_cli(["--version"])
         self.assertEqual(rc, 0)
-        self.assertIn(__version__, out)
+        self.assertEqual(__version__, "0.1.0")
+        self.assertEqual(out.strip(), "usdzgate 0.1.0")
         self.assertEqual(err, "")
 
     def test_bundled_fixtures_exit_codes_and_formats(self) -> None:

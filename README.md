@@ -1,14 +1,14 @@
 # usdzgate
 
 [![CI](https://github.com/LeeJUNhao791/usdzgate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/usdzgate/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/usdzgate?include_prereleases)](https://github.com/LeeJUNhao791/usdzgate/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/usdzgate)](https://github.com/LeeJUNhao791/usdzgate/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **English** | [简体中文](README.zh-CN.md)
 
 **Stop shipping broken, misaligned, 100x-shrunk USDZ files to iOS AR Quick Look: statically gate Apple `.usdz` 64-byte ZIP mmap alignment, `ZIP_STORED`, `upAxis`/`metersPerUnit`, iOS texture VRAM budgets, and GLB↔USDZ cross-platform parity in one offline command.**
 
-> Preview release (`v0.1.0-preview.2`): install in a fresh virtual environment.
+> Stable release [**v0.1.0**](https://github.com/LeeJUNhao791/usdzgate/releases/tag/v0.1.0): install in a fresh virtual environment (`python -m pip install --no-deps .` or `-e .`); GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`, and `usdzgate --version` prints `usdzgate 0.1.0`.
 
 *Pure Python 3.11+ standard library &middot; Zero third-party runtime dependencies &middot; 100% offline deterministic core &middot; Cross-platform (Linux, macOS, Windows)*
 
@@ -83,7 +83,7 @@ usdzgate parity examples/sofa.glb examples/ship-ready-sofa.usdz --format json
 | --- | --- | :--- |
 | `usdzgate check <model.usdz>` | Offline static Apple USDZ container, spatial, and VRAM gate | `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
 | `usdzgate parity <model.glb> <model.usdz>` | Full USDZ gate plus GLB↔USDZ scale, axis, and PBR texture parity | `--max-scale-ratio 1.05`, `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
-| `usdzgate --version` | Print installed version (`usdzgate 0.1.0-preview.2`) and exit `0` | — |
+| `usdzgate --version` | Print installed version (`usdzgate 0.1.0`) and exit `0` | — |
 
 | Exit | Status | Meaning |
 | :---: | :---: | :--- |

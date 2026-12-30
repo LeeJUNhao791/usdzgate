@@ -1,14 +1,14 @@
 # usdzgate
 
 [![CI](https://github.com/LeeJUNhao791/usdzgate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/LeeJUNhao791/usdzgate/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/usdzgate?include_prereleases)](https://github.com/LeeJUNhao791/usdzgate/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/usdzgate)](https://github.com/LeeJUNhao791/usdzgate/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
 **别再把未 64 字节对齐、缩水 100 倍的故障 USDZ 发往 iOS AR Quick Look：一条离线命令静态门禁 Apple `.usdz` 64 字节 ZIP mmap 对齐、`ZIP_STORED`、`upAxis`/`metersPerUnit`、iOS 纹理显存预算与 GLB↔USDZ 跨平台交付一致性。**
 
-> 预览版（`v0.1.0-preview.2`）：建议在全新虚拟环境中安装体验。
+> 稳定版 [**v0.1.0**](https://github.com/LeeJUNhao791/usdzgate/releases/tag/v0.1.0)：建议在全新虚拟环境中安装（`python -m pip install --no-deps .` 或 `-e .`）；GitHub 标签 `v0.1.0` 与 `pyproject.toml` 中的 `0.1.0` 一致，`usdzgate --version` 输出 `usdzgate 0.1.0`。
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方运行时依赖 &middot; 100% 离线确定性内核 &middot; 跨平台（Linux / macOS / Windows）*
 
@@ -83,7 +83,7 @@ usdzgate parity examples/sofa.glb examples/ship-ready-sofa.usdz --format json
 | --- | --- | :--- |
 | `usdzgate check <model.usdz>` | 离线静态检查 Apple USDZ 容器对齐、空间尺度与显存预算 | `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
 | `usdzgate parity <model.glb> <model.usdz>` | 全套 USDZ 检查 + GLB↔USDZ 尺度、轴向与 PBR 纹理一致性门禁 | `--max-scale-ratio 1.05`, `--max-tex-px 4096`, `--max-vram-mib 128`, `--format text\|json\|markdown\|html`, `--out <new-dir>`, `--max-file-bytes N` |
-| `usdzgate --version` | 输出已安装版本号（`usdzgate 0.1.0-preview.2`）并退出 `0` | — |
+| `usdzgate --version` | 输出已安装版本号（`usdzgate 0.1.0`）并退出 `0` | — |
 
 | 退出码 | 状态 | 含义 |
 | :---: | :---: | :--- |
